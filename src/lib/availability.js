@@ -90,7 +90,7 @@ export async function findFreeRoom(
       `SELECT id
        FROM bookings
        WHERE room_id = ?
-         AND booking_status IN ('pending', 'confirmed')
+         AND status IN ('pending', 'confirmed')
          AND check_in < ?
          AND check_out > ?
        LIMIT 1`,

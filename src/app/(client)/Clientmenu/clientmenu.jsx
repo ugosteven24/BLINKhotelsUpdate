@@ -173,7 +173,7 @@ export default function Menu() {
           {/* Mobile Menu Toggle */}
           <button
             type="button"
-            className="mobile-menu-toggle "
+            className="mobile-menu-toggle"
             aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
             aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen((prev) => !prev)}
